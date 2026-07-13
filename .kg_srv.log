@@ -1,0 +1,8 @@
+
+> app-starter@0.1.0 start
+> next start -p 3998
+
+▲ Next.js 16.2.10
+- Local:         http://localhost:3998
+- Network:       http://172.19.14.34:3998
+✓ Ready in 155ms
